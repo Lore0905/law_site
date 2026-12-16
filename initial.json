@@ -1,0 +1,20 @@
+{
+ "initials":"AM","brand":"Alessandro Moretti","subtitle":"Studio legale",
+ "home":"Home","profile":"Profilo","areas":"Competenze","contacts":"Contatti",
+ "headerButton":"Contattami","label":"Avvocato civilista a Milano","name":"Alessandro\nMoretti",
+ "intro":"Assistenza legale per privati e imprese, con un approccio fondato sull’ascolto, la chiarezza e la tutela dei tuoi interessi.",
+ "cta":"Richiedi una consulenza","bioLink":"Scopri il profilo",
+ "photo":{"src":"/ritratto.webp","x":50,"y":40,"zoom":100,"alt":"Avvocato Alessandro Moretti"},
+ "heading":"Aree di competenza",
+ "cards":[
+ {"icon":"users-round","title":"Diritto di famiglia","body":"Separazioni, divorzi e tutela dei minori.","details":"Affianco le famiglie nella definizione degli accordi di separazione, nelle questioni di mantenimento e nella gestione della responsabilità genitoriale."},
+ {"icon":"scroll-text","title":"Contrattualistica","body":"Redazione e revisione di contratti civili e commerciali.","details":"Seguo la trattativa, la verifica delle clausole e la gestione delle controversie relative all’esecuzione degli accordi."},
+ {"icon":"building-2","title":"Diritto immobiliare","body":"Compravendite, locazioni e rapporti condominiali.","details":"Offro assistenza nella verifica degli accordi preliminari, nella gestione dei rapporti tra proprietari e inquilini e nelle liti condominiali."},
+ {"icon":"scale","title":"Responsabilità civile","body":"Tutela dei diritti e risarcimento dei danni.","details":"Esamino la documentazione e seguo la richiesta di risarcimento dalla prima comunicazione alla trattativa con la controparte."},
+ {"icon":"briefcase-business","title":"Diritto d’impresa","body":"Consulenza continuativa per aziende e professionisti.","details":"Seguo i rapporti con clienti e fornitori, la gestione degli insoluti e la negoziazione di accordi commerciali."},
+ {"icon":"landmark","title":"Successioni","body":"Eredità, testamenti e divisioni ereditarie.","details":"Assisto gli eredi nella ricostruzione del patrimonio e nella ricerca di un accordo per la divisione dei beni."}
+ ],
+ "bioLabel":"Profilo professionale","bioTitle":"Il mio percorso","bio":"Sono Alessandro Moretti, avvocato civilista a Milano. Mi occupo delle questioni che toccano la vita quotidiana delle persone e delle imprese, dai rapporti familiari ai contratti commerciali.\n\nNel primo incontro ascolto la tua storia ed esamino i documenti. Poi valutiamo insieme le strade possibili, i tempi e i costi di ogni scelta.",
+ "bioPhoto":null,"contactTitle":"Parliamone","contactText":"Ricevo in studio su appuntamento. Per fissare un primo incontro puoi scrivermi o telefonare.",
+ "email":"studio@moretti.example","phone":"+39 02 0000 0000","address":"Via della Spiga 12, Milano","footer":"© 2026 Studio Legale Alessandro Moretti","top":"Torna in alto"
+}
