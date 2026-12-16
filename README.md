@@ -18,3 +18,22 @@ Usare un singolo processo Node dietro un proxy HTTPS, impostare SECURE_COOKIE=1 
 ## Verifica
 
 Con Chrome installato, `npm test` usa un server temporaneo sulla porta 31892 con dati separati. Font Manrope e Newsreader e icone Lucide sono serviti localmente, licenze in public.
+
+## GitHub Pages
+
+Il workflow `.github/workflows/pages.yml` pubblica la versione statica a ogni push su `main`. È possibile anche avviarlo dalla scheda Actions con **Run workflow** su main. Per la prima attivazione, in [Settings → Pages](https://github.com/Lore0905/law_site/settings/pages) selezionare **Build and deployment → Source → GitHub Actions**. L’indirizzo previsto è https://lore0905.github.io/law_site/.
+
+Pages ospita solo il portfolio pubblico. L’editor e le API richiedono Node.js. Per aggiornare il sito dal computer su cui si trova la cartella data, aprire l’editor locale, premere **Pubblica**, quindi eseguire dalla radice del progetto
+
+```sh
+npm run export
+npm run build
+git add pages-content
+git diff --cached --stat
+git commit -m "Aggiorna portfolio"
+git push origin main
+```
+
+Per la prima pubblicazione includere anche il workflow, gli script e le modifiche al codice. La build legge solo `pages-content/` e le risorse pubbliche. Il comando `npm run export` sostituisce questa copia con i contenuti locali e le sole immagini referenziate. Foto e testi inseriti in Git possono restare nella cronologia anche dopo la rimozione. Il token amministrativo non va inserito in GitHub Secrets.
+
+Su un nuovo computer, prima del primo avvio, per riprendere la versione esportata si può copiare `pages-content` in una cartella `data` **solo se questa è assente**. Il server genera un nuovo token. Per verificare la versione statica con Chrome eseguire `npm run test:pages`.

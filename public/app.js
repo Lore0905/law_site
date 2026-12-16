@@ -2,7 +2,7 @@ import {render,tool,esc,icon,picture,choices} from './view.js'
 const $=q=>document.querySelector(q), main=$('main'), dialog=$('dialog')
 const admin=location.pathname==='/admin/edit'
 let editing=admin, dirty=false
-const s=await fetch('/api/site').then(r=>r.json())
+const s=await fetch(document.documentElement.hasAttribute('data-static') ? './site.json' : '/api/site').then(r=>r.json())
 async function post(path,body){
  const res=await fetch('/api/'+path,{method:'POST',headers:{'X-Editor':'1'},body})
  const msg=await res.text()
