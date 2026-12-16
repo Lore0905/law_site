@@ -9,11 +9,11 @@ Al primo avvio viene creato `data/admin-token.txt`. Conservarlo in privato. Per 
 
 Cliccare su un testo per modificarlo. Per la foto scegliere un file, regolare posizione e zoom, poi applicare. Il ritaglio cambia secondo le dimensioni dello schermo. Il pulsante + aggiunge una competenza. Ogni scheda può mostrare una foto al posto dell’icona. Anteprima nasconde i controlli. Pubblica salva tutte le modifiche. Le bozze restano in memoria fino al ricaricamento della pagina.
 
-I dati iniziali e il ritratto sono dimostrativi. Sostituirli prima di rendere pubblico il sito. Il nome appare in più punti modificabili separatamente. Aggiornare anche il testo alternativo del ritratto e i contatti.
+Il profilo e i recapiti fanno riferimento alla [scheda dello Studio GTA](https://gtastudio.eu/professionisti/filippo-barbieri/) e alla [Commissione Giovani AIAS](https://www.avvocatisport.it/commissione_giovani.html). Il popup usa il numero e l’email della sezione Contatti. Il nome appare in più punti modificabili separatamente. Aggiornare anche il testo alternativo del ritratto e i contatti.
 
 ## Hosting
 
-Usare un singolo processo Node dietro un proxy HTTPS, impostare SECURE_COOKIE=1 e consentire upload fino a 12 MB. HOST e PORT configurano l’ascolto. Servire solo tramite Node, senza esporre la cartella di progetto. DATA_DIR indica il percorso persistente, di default data. Effettuare backup privati di questa directory. Il file site.json viene creato alla prima pubblicazione. Le immagini caricate in uploads sono accessibili tramite URL già dal caricamento e restano su disco anche dopo la rimozione dalla pagina. Usare solo immagini destinate al pubblico.
+Usare un singolo processo Node dietro un proxy HTTPS, impostare SECURE_COOKIE=1 e consentire upload fino a 12 MB. HOST e PORT configurano l’ascolto. Servire solo tramite Node, senza esporre la cartella di progetto. DATA_DIR indica il percorso persistente, di default data. Effettuare backup privati di questa directory. Al primo avvio, il server importa la copia pubblica da pages-content se manca site.json. Le immagini caricate in uploads sono accessibili tramite URL già dal caricamento e restano su disco anche dopo la rimozione dalla pagina. Usare solo immagini destinate al pubblico.
 
 ## Verifica
 

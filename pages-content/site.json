@@ -1,15 +1,15 @@
 {
-  "initials": "AM",
-  "brand": "Alessandro Moretti",
-  "subtitle": "Studio legale",
+  "initials": "FB",
+  "brand": "Filippo Barbieri",
+  "subtitle": "Avvocato",
   "home": "Home",
   "profile": "Profilo",
   "areas": "Competenze",
   "contacts": "Contatti",
   "headerButton": "Contattami",
-  "label": "Avvocato civilista a Milano",
-  "name": "Alessandro\nMoretti",
-  "intro": "Assistenza legale per privati e imprese, con un approccio fondato sull’ascolto, la chiarezza e la tutela dei tuoi interessi.",
+  "label": "Diritto sportivo e d’impresa",
+  "name": "Filippo\nBarbieri",
+  "intro": "Assisto atleti, società sportive e imprese nella gestione dei contratti, nella prevenzione degli abusi e nelle controversie.",
   "cta": "Richiedi una consulenza",
   "bioLink": "Scopri il profilo",
   "photo": {
@@ -17,63 +17,64 @@
     "x": 50,
     "y": 50,
     "zoom": 100,
-    "alt": ""
+    "alt": "Avv. Filippo Barbieri"
   },
   "heading": "Aree di competenza",
   "cards": [
     {
-      "title": "Diritto di famiglia",
-      "body": "Separazioni, divorzi e tutela dei minori.",
-      "details": "Affianco le famiglie nella definizione degli accordi di separazione, nelle questioni di mantenimento e nella gestione della responsabilità genitoriale.",
+      "title": "Diritto sportivo",
+      "body": "Assistenza ad atleti, club, sponsor e organizzatori di eventi.",
+      "details": "Seguo i rapporti tra i protagonisti dello sport, dalle associazioni dilettantistiche alle società professionistiche. Ho maturato esperienza nel motorsport, nel calcio, nel basket e nel tennis.",
       "icon": "users-round",
       "photo": null
     },
     {
-      "title": "Contrattualistica",
-      "body": "Redazione e revisione di contratti civili e commerciali.",
-      "details": "Seguo la trattativa, la verifica delle clausole e la gestione delle controversie relative all’esecuzione degli accordi.",
+      "title": "Safeguarding",
+      "body": "Prevenzione di abusi, violenze e discriminazioni nello sport.",
+      "details": "Aiuto le società sportive a definire procedure di tutela e a formare chi le applica. Ho svolto anche il ruolo di responsabile per la prevenzione di abusi, violenze e discriminazioni.",
+      "icon": "shield-check",
+      "photo": null
+    },
+    {
+      "title": "Contratti",
+      "body": "Accordi commerciali e sponsorizzazioni sportive.",
+      "details": "Affianco imprese e operatori dello sport nella stesura e nella revisione dei contratti. Esamino con il cliente gli impegni delle parti, le scadenze e le condizioni per concludere il rapporto.",
       "icon": "scroll-text",
       "photo": null
     },
     {
-      "title": "Diritto immobiliare",
-      "body": "Compravendite, locazioni e rapporti condominiali.",
-      "details": "Offro assistenza nella verifica degli accordi preliminari, nella gestione dei rapporti tra proprietari e inquilini e nelle liti condominiali.",
-      "icon": "building-2",
-      "photo": null
-    },
-    {
-      "title": "Responsabilità civile",
-      "body": "Tutela dei diritti e risarcimento dei danni.",
-      "details": "Esamino la documentazione e seguo la richiesta di risarcimento dalla prima comunicazione alla trattativa con la controparte.",
+      "title": "Contenzioso",
+      "body": "Assistenza nelle controversie civili e sportive.",
+      "details": "Quando nasce una controversia, ricostruisco i fatti insieme al cliente, esamino gli accordi e la corrispondenza e valuto le possibili iniziative a tutela dei suoi interessi.",
       "icon": "scale",
       "photo": null
     },
     {
-      "title": "Diritto d’impresa",
-      "body": "Consulenza continuativa per aziende e professionisti.",
-      "details": "Seguo i rapporti con clienti e fornitori, la gestione degli insoluti e la negoziazione di accordi commerciali.",
-      "icon": "briefcase-business",
+      "title": "Compliance",
+      "body": "Procedure interne per imprese e organizzazioni sportive.",
+      "details": "Affianco le organizzazioni nella revisione delle proprie procedure, con particolare attenzione alla distribuzione delle responsabilità e ai controlli interni.",
+      "icon": "building-2",
       "photo": null
     },
     {
-      "title": "Successioni",
-      "body": "Eredità, testamenti e divisioni ereditarie.",
-      "details": "Assisto gli eredi nella ricostruzione del patrimonio e nella ricerca di un accordo per la divisione dei beni.",
-      "icon": "landmark",
+      "title": "Diritto civile e commerciale",
+      "body": "Consulenza nei rapporti tra imprese e partner commerciali.",
+      "details": "Seguo le questioni che sorgono durante un rapporto commerciale, dall’interpretazione degli accordi alla gestione di eventuali inadempimenti.",
+      "icon": "briefcase-business",
       "photo": null
     }
   ],
   "bioLabel": "Profilo professionale",
   "bioTitle": "Il mio percorso",
-  "bio": "Sono Alessandro Moretti, avvocato civilista a Milano. Mi occupo delle questioni che toccano la vita quotidiana delle persone e delle imprese, dai rapporti familiari ai contratti commerciali.\n\nNel primo incontro ascolto la tua storia ed esamino i documenti. Poi valutiamo insieme le strade possibili, i tempi e i costi di ogni scelta.",
+  "bio": "Mi sono laureato in Giurisprudenza a Trento e ho approfondito il diritto sportivo con il master in Diritto e Sport alla Sapienza di Roma. Nel 2024 ho conseguito l’abilitazione a Venezia. Sono iscritto all’Ordine degli Avvocati di Vicenza.\n\nCollaboro con lo Studio Legale GTA a Bassano del Grappa. Faccio parte della Commissione Giovani dell’Associazione Italiana Avvocati dello Sport, dove mi occupo anche di safeguarding.",
   "bioPhoto": null,
   "contactTitle": "Parliamone",
-  "contactText": "Ricevo in studio su appuntamento. Per fissare un primo incontro puoi scrivermi o telefonare.",
-  "email": "studio@moretti.example",
-  "phone": "+39 02 0000 0000",
-  "address": "Via della Spiga 12, Milano",
-  "footer": "© 2026 Studio Legale Alessandro Moretti",
+  "contactText": "Per richiedere una consulenza, scrivimi direttamente o chiama lo Studio Legale GTA a Bassano del Grappa.",
+  "email": "filippo.barbieri@gtastudio.eu",
+  "phone": "+39 0424 566112",
+  "address": "Via XI Febbraio 1, 36061 Bassano del Grappa (VI)",
+  "footer": "© 2026 Avv. Filippo Barbieri · Foro di Vicenza",
   "top": "Torna in alto",
+  "linkedin": "https://www.linkedin.com/in/filippo-barbieri-12b901159/",
   "revision": 0
 }

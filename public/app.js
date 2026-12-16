@@ -36,6 +36,7 @@ function redraw(){
 if(admin&&!$('#login'))redraw()
 window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}}
 function modal(title,html,apply,submit='Applica'){
+ dialog.setAttribute('aria-label',title)
  dialog.innerHTML=tool('close','Chiudi','x')+'<h3>'+esc(title)+'</h3><form>'+html+(apply?'<button class="btn">'+submit+'</button>':'')+'</form>'
  dialog.showModal()
  $('dialog form').onsubmit=e=>{
@@ -99,6 +100,12 @@ document.addEventListener('click',async e=>{
  const [action,id]=el.dataset.act.split('-'), i=Number(id)
  const track=$('.track')
  switch(action){
+ case 'consult':{
+ const phone='tel:'+s.phone.replace(/[^+0-9]/g,'')
+ const mail='mailto:'+s.email.trim()+'?subject='+encodeURIComponent('Richiesta di consulenza')
+ const option=(href,symbol,label,value)=>`<a href="${esc(href)}">${icon(symbol)}<span><b>${label}</b><small>${esc(value)}</small></span>${icon('arrow-up-right')}</a>`
+ modal(s.cta,'<div class="consult">'+option(phone,'phone','Chiama lo studio',s.phone)+option(mail,'mail','Invia un’email',s.email)+'</div>')
+ break}
  case 'menu':$('nav').classList.toggle('show');break
  case 'next':case 'prev':track.scrollBy({left:(action==='next'?1:-1)*(track.firstElementChild.offsetWidth+20),behavior:'smooth'});break
  case 'close':dialog.close();break

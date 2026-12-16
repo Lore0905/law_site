@@ -25,12 +25,13 @@ export function render(s,edit=false){
  <div class="wrap"><div class="copy">
  <div class="label">${t('label')}</div><h1>${t('name')}</h1>
  <p>${t('intro')}</p>
- <div class="actions"><a href="#contacts" class="btn">${t('cta')}${icon('arrow-up-right')}</a><a href="#profile" class="under">${t('bioLink')}${icon('arrow-down')}</a></div>
+ <div class="actions"><button type="button" class="btn" aria-haspopup="dialog" data-act="consult">${t('cta')}${icon('arrow-up-right')}</button><a href="#profile" class="under">${t('bioLink')}${icon('arrow-down')}</a></div>
  </div></div></section>
  ${edit||cards?`<section class="wrap areas" id="areas"><div class="row"><h2>${t('heading')}</h2><div class="arrows">${tool('prev','Precedenti','arrow-left')}${tool('next','Successive','arrow-right')}</div></div>
  <div class="track">${cards}${edit?'<button class="add" data-act="add">'+icon('plus')+' Aggiungi scheda</button>':''}</div></section>`:''}
  <section id="profile"><div class="wrap split"><div><div class="label">${t('bioLabel')}</div><h2>${t('bioTitle')}</h2>${s.bioPhoto||edit?photo('bioPhoto'):''}</div><p>${t('bio')}</p></div></section>
  <section id="contacts"><div class="wrap split"><div><h2>${t('contactTitle')}</h2><p>${t('contactText')}</p></div><div class="links">
  ${link('email','mail','mailto:'+s.email)}${link('phone','phone','tel:'+s.phone.replace(/[^+0-9]/g,''))}${link('address','map-pin','https://maps.google.com/?q='+encodeURIComponent(s.address))}
+ ${edit?link('linkedin','arrow-up-right', '#contacts'):/^https:\/\/(www\.)?linkedin\.com\/in\//.test(s.linkedin)?`<a href="${esc(s.linkedin)}" target="_blank" rel="noopener noreferrer">${icon('arrow-up-right')}LinkedIn</a>`:''}
  </div></div><footer class="wrap row">${t('footer')}<a href="#home">${t('top')}${icon('arrow-up-right')}</a></footer></section>`
 }

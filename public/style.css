@@ -104,13 +104,23 @@ article,.add{flex-basis:calc(50% - 10px)}.split{gap:5%}
 @media(max-width:700px){
 header .wrap{height:76px}.head,.bar small{display:none}
 .brand strong{font-size:36px}.brand small{font-size:9px}
-.hero{display:flex;flex-direction:column-reverse}
+.hero.empty{padding-bottom:20px}
 .copy{width:100%;padding:40px 0 12px;min-height:auto}.copy p{width:100%;font-size:15px}
 h1{font-size:clamp(58px,15vw,86px);margin:22px 0 12px}
-.actions{margin-top:22px}.actions a{font-size:12px;gap:6px}.actions .btn{min-height:47px;padding:0 12px}
+.actions{margin-top:22px}.actions :is(a,button){font-size:12px;gap:6px}.actions .btn{min-height:47px;padding:0 12px}
 .hero > .photo{position:relative;inset:auto;aspect-ratio:1.38;width:100%}
 .hero > .photo:after{background:linear-gradient(var(--cream),transparent 14%)}
-.empty .hero > .photo{aspect-ratio:auto}.empty .photo:has(button){height:80px}
+.hero.empty > .photo{aspect-ratio:auto}.empty .photo:has(button){height:80px}
+.hero:not(.empty){display:grid;grid-template-columns:5% 46% 44% 5%;grid-template-rows:1fr 1.4fr auto auto;padding-bottom:32px}
+.hero:not(.empty) :is(.wrap,.copy){display:contents}
+.hero:not(.empty) > .photo{grid-area:1/2/3/5;justify-self:end;width:58vw;aspect-ratio:auto;margin-top:10px;min-height:min(67vw,390px);align-self:stretch}
+.hero:not(.empty) > .photo:after{background:linear-gradient(90deg,var(--cream),transparent 40%),linear-gradient(0deg,var(--cream),transparent 28%),linear-gradient(var(--cream),transparent 3%)}
+.hero:not(.empty) .label{grid-area:1/2;align-self:end;display:block;font-size:clamp(9px,2.55vw,13px);letter-spacing:.16em;text-wrap:balance}
+.hero:not(.empty) .label:before{display:block;width:32px;margin-bottom:14px}
+.hero:not(.empty) h1{grid-area:2/2;align-self:start;font-size:clamp(36px,12.6vw,80px);margin:18px 0 24px;line-height:.98}
+.hero:not(.empty) .copy p{grid-area:3/2/4/4;margin-top:8px}
+.hero:not(.empty) .actions{grid-area:4/2/5/4}
+.hero .editPhoto{font-size:11px;padding:0 10px;min-height:36px;gap:6px}
 .areas{padding:42px 0}h2{font-size:36px}.arrows{gap:6px}.arrows .tool{width:34px;height:34px}
 .track{margin-top:20px}article,.add{flex-basis:90%}
 .split{grid-template-columns:1fr;gap:26px;padding:54px 0}.split p,.links{font-size:16px}
@@ -122,3 +132,10 @@ dialog{padding:24px}
 .areas .row{gap:12px}
 .areas .row h2{margin-right:auto}
 @media(max-width:700px){.areas h2{font-size:clamp(28px,8.1vw,36px)}.areas .row{gap:6px}.areas:has(.add) h2{font-size:26px}}
+
+.consult{display:grid;gap:12px}
+.consult a{justify-content:flex-start;background:white;border:1px solid var(--border);border-radius:8px;color:var(--wine);padding:16px;gap:14px}
+.consult a:is(:hover,:focus-visible){background:var(--cream);border-color:var(--wine)}
+.consult span{flex:1;min-width:0}
+.consult small{display:block;color:var(--ink);font-size:14px}
+@media(max-width:480px){.consult a{padding:12px;gap:9px}.consult small{font-size:12px}.consult svg:last-child{display:none}}

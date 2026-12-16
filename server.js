@@ -12,7 +12,11 @@ if(!fs.existsSync(tokenFile))fs.writeFileSync(tokenFile,random()+'\n',{flag:'wx'
 const token=fs.readFileSync(tokenFile,'utf8').trim()
 if(!/^[a-f0-9]{64}$/.test(token))throw Error('Token non valido')
 const defaults=JSON.parse(fs.readFileSync('initial.json'))
-let site=fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):{...defaults,revision:0}
+if(!fs.existsSync(file)&&fs.existsSync('pages-content/site.json')){
+ fs.cpSync('pages-content/uploads',data+'/uploads',{recursive:true,force:false})
+ fs.copyFileSync('pages-content/site.json',file)
+}
+let site={...defaults,revision:0,...(fs.existsSync(file)?JSON.parse(fs.readFileSync(file)):{})}
 const sessions=new Map()
 setInterval(()=>{for(const [id,end] of sessions)if(end<Date.now())sessions.delete(id)},60000).unref()
 const uploaded=p=>/^\/uploads\/[a-f0-9]{64}\.webp$/.test(p)
